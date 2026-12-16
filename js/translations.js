@@ -39,7 +39,7 @@ window.t = {
     location: 'Giza, Egypt',
     email: 'hazem.soliman.dev@gmail.com',
     aboutBio: 'I am a highly motivated Full-Stack Developer specializing in building production-ready SaaS platforms, enterprise business ecosystems, and AI-integrated web applications. I love creating software that solves real-world problems and delivers premium user experiences.',
-    aboutCurrently: 'Software Engineering Intern at Raya IT — RTU Integration & SW Development Track (Sep 2026 – Present); completed soft skills, Foundations, and Sprint 1 (Networks & Web).',
+    aboutCurrently: 'Software Engineering Intern at Raya IT — RTU Integration & SW Development Track (Sep 2026 – Present); completed soft skills, Foundations, Sprint 1 (Java), and Sprint 2 (Advanced Java).',
     aboutContributed: 'Built MedFlow at XPilot — a SaaS medical platform with 5 dashboards; previously contributed to Otasky (live marketplace) and KONTAINAR (4-platform ERP/CRM).',
     aboutShipped: 'Recently shipped AI-driven and SaaS tools like NexFlow, HireFlow, InsightAgent, and ProposliGo.',
     aboutEducation: 'B.Sc. in Business Information Systems — Capital University (Helwan), Graduated 2026 (GPA: 81.64%).',
@@ -199,7 +199,7 @@ window.t = {
         company: 'Raya IT (RTU Program)',
         period: '09/2026 – Present',
         type: 'Cairo',
-        desc: 'Interning in the RTU Integration & SW Development track at Raya IT. Completed soft skills, Foundations, and Sprint 1 (Networks & Web) training; continuing through the remaining track curriculum.'
+        desc: 'Interning in the RTU Integration & SW Development track at Raya IT. Completed soft skills, Foundations, Sprint 1 (Java), and Sprint 2 (Advanced Java) training; continuing through the remaining track curriculum.'
       },
       {
         role: 'Full-Stack Developer',
@@ -320,7 +320,7 @@ window.t = {
     location: 'الجيزة، مصر',
     email: 'hazem.soliman.dev@gmail.com',
     aboutBio: 'أنا مطور ويب متكامل (Full-Stack) شغوف ببناء منصات SaaS الجاهزة للإنتاج، والأنظمة البيئية للمؤسسات، وتطبيقات الويب المدمجة بالذكاء الاصطناعي. أهتم بإنشاء برمجيات تحل مشاكل حقيقية وتقدم تجارب مستخدم ممتازة.',
-    aboutCurrently: 'أعمل حالياً كمتدرب هندسة برمجيات في شركة Raya IT — ضمن مسار RTU للتكامل وتطوير البرمجيات (سبتمبر 2026 – الحالي)؛ أنهيت تدريب المهارات الشخصية ومرحلة Foundations والسبرينت الأول (الشبكات والويب).',
+    aboutCurrently: 'أعمل حالياً كمتدرب هندسة برمجيات في شركة Raya IT — ضمن مسار RTU للتكامل وتطوير البرمجيات (سبتمبر 2026 – الحالي)؛ أنهيت تدريب المهارات الشخصية ومرحلة Foundations والسبرينت الأول (Java) والسبرينت الثاني (Advanced Java).',
     aboutContributed: 'بنيت منصة MedFlow في شركة XPilot — منصة طبية كخدمة (SaaS) تحتوي على 5 لوحات تحكم؛ وساهمت سابقاً في Otasky (منصة عمل حر حية) و KONTAINAR (نظام ERP/CRM متكامل من 4 منصات).',
     aboutShipped: 'أطلقت مؤخراً أدوات برمجية مدعومة بالذكاء الاصطناعي مثل NexFlow و HireFlow و InsightAgent و ProposliGo.',
     aboutEducation: 'بكالوريوس نظم معلومات الأعمال — جامعة حلوان (كلية التجارة وإدارة الأعمال)، تخرج عام 2026 (المعدل التراكمي: 81.64%).',
@@ -480,7 +480,7 @@ window.t = {
         company: 'Raya IT (برنامج RTU)',
         period: '09/2026 – الحالي',
         type: 'القاهرة',
-        desc: 'متدرب هندسة برمجيات ضمن مسار RTU للتكامل وتطوير البرمجيات في راية. أنهيت تدريب المهارات الشخصية ومرحلة Foundations والسبرينت الأول (الشبكات والويب)، وأواصل استكمال باقي منهج المسار التدريبي.'
+        desc: 'متدرب هندسة برمجيات ضمن مسار RTU للتكامل وتطوير البرمجيات في راية. أنهيت تدريب المهارات الشخصية ومرحلة Foundations والسبرينت الأول (Java) والسبرينت الثاني (Advanced Java)، وأواصل استكمال باقي منهج المسار التدريبي.'
       },
       {
         role: 'مطور ويب متكامل (Full-Stack Developer)',
