@@ -34,14 +34,14 @@ window.t = {
 
     // About Me Content
     name: 'Hazem Soliman',
-    title: 'Full-Stack Developer',
-    subtitle: 'Building production SaaS platforms, enterprise systems, and AI-integrated applications.',
+    title: 'Full-Stack Engineer',
+    subtitle: 'Java backends and TypeScript front ends, with JUnit 5 test suites.',
     location: 'Giza, Egypt',
     email: 'hazem.soliman.dev@gmail.com',
-    aboutBio: 'I am a highly motivated Full-Stack Developer specializing in building production-ready SaaS platforms, enterprise business ecosystems, and AI-integrated web applications. I love creating software that solves real-world problems and delivers premium user experiences.',
-    aboutCurrently: 'Software Engineering Intern at Raya IT — RTU Integration & SW Development Track (Sep 2026 – Present); completed soft skills, Foundations, Sprint 1 (Java), and Sprint 2 (Advanced Java).',
-    aboutContributed: 'Built MedFlow at XPilot — a SaaS medical platform with 5 dashboards; previously contributed to Otasky (live marketplace) and KONTAINAR (4-platform ERP/CRM).',
-    aboutShipped: 'Recently shipped AI-driven and SaaS tools like NexFlow, HireFlow, InsightAgent, and ProposliGo.',
+    aboutBio: 'Full-stack engineer working across Java backends and TypeScript front ends. I care most about code that holds up: domain models with real validation rules, schemas that stay correct under concurrency, and tests that pin down the boundaries. I like building software that solves a real problem and stays maintainable after the first release.',
+    aboutCurrently: 'Software Engineering Intern at Raya IT — RTU Integration & Software Development Track (Sep 2026 – Present); completed the soft-skills track, Foundations, Sprint 1 (Java) and Sprint 2 (Advanced Java).',
+    aboutContributed: 'Contributing to Sufra, a shared Java codebase, through pull requests; built MedFlow at XPilot — a multi-tenant SaaS platform for clinics; previously worked on Otasky and KONTAINAR.',
+    aboutShipped: 'Building Transaction Pipeline — Java 21 services applying design patterns, with a GitHub Actions pipeline that runs the tests.',
     aboutEducation: 'B.Sc. in Business Information Systems — Capital University (Helwan), Graduated 2026 (GPA: 81.64%).',
     aboutLeadership: 'Leadership role: Team Leader at Digitopia Hackathon 2025 (led 5-member team to deliver an MVP in 48h) and DEPI Group Leader.',
 
@@ -325,14 +325,14 @@ window.t = {
 
     // About Me Content
     name: 'حازم سليمان',
-    title: 'مطور ويب متكامل (Full-Stack Developer)',
-    subtitle: 'بناء منصات برمجية كخدمة (SaaS) تجارية، أنظمة مؤسسية، وتطبيقات مدمجة بالذكاء الاصطناعي.',
+    title: 'مهندس ويب متكامل (Full-Stack Engineer)',
+    subtitle: 'خلفيات Java وواجهات TypeScript، مع اختبارات JUnit 5.',
     location: 'الجيزة، مصر',
     email: 'hazem.soliman.dev@gmail.com',
-    aboutBio: 'أنا مطور ويب متكامل (Full-Stack) شغوف ببناء منصات SaaS الجاهزة للإنتاج، والأنظمة البيئية للمؤسسات، وتطبيقات الويب المدمجة بالذكاء الاصطناعي. أهتم بإنشاء برمجيات تحل مشاكل حقيقية وتقدم تجارب مستخدم ممتازة.',
+    aboutBio: 'مهندس ويب متكامل أعمل على خلفيات Java وواجهات TypeScript. يهمني الكود اللي يصمد: نماذج مجال بقواعد تحقق حقيقية، ومخططات بيانات تفضل صحيحة تحت التزامن، واختبارات تثبت الحالات الحدّية. أحب أبني برمجيات تحل مشكلة حقيقية وتفضل قابلة للصيانة بعد أول إصدار.',
     aboutCurrently: 'أعمل حالياً كمتدرب هندسة برمجيات في شركة Raya IT — ضمن مسار RTU للتكامل وتطوير البرمجيات (سبتمبر 2026 – الحالي)؛ أنهيت تدريب المهارات الشخصية ومرحلة Foundations والسبرينت الأول (Java) والسبرينت الثاني (Advanced Java).',
-    aboutContributed: 'بنيت منصة MedFlow في شركة XPilot — منصة طبية كخدمة (SaaS) تحتوي على 5 لوحات تحكم؛ وساهمت سابقاً في Otasky (منصة عمل حر حية) و KONTAINAR (نظام ERP/CRM متكامل من 4 منصات).',
-    aboutShipped: 'أطلقت مؤخراً أدوات برمجية مدعومة بالذكاء الاصطناعي مثل NexFlow و HireFlow و InsightAgent و ProposliGo.',
+    aboutContributed: 'أساهم في Sufra، قاعدة كود Java مشتركة، من خلال pull requests؛ وبنيت منصة MedFlow في XPilot — منصة SaaS متعددة المستأجرين للعيادات؛ وعملت سابقاً على Otasky و KONTAINAR.',
+    aboutShipped: 'أبني Transaction Pipeline — خدمات Java 21 تطبّق design patterns، مع GitHub Actions بيشغّل الاختبارات.',
     aboutEducation: 'بكالوريوس نظم معلومات الأعمال — جامعة حلوان (كلية التجارة وإدارة الأعمال)، تخرج عام 2026 (المعدل التراكمي: 81.64%).',
     aboutLeadership: 'الأدوار القيادية: قائد فريق في هاكاثون Digitopia 2025 (قدت فريقاً من 5 أعضاء لتقديم منتج MVP خلال 48 ساعة) وقائد مجموعة في مبادرة DEPI.',
 
