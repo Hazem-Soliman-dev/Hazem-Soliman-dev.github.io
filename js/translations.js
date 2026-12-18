@@ -149,6 +149,16 @@ window.t = {
           'Generated real-time corporate financial reports (Income Statement, Balance Sheet).'
         ]
       },
+      aldaleel: {
+        title: 'Aldaleel-Raqamee — Stock Reservation & Inventory API',
+        desc: 'High-concurrency Django REST API for stock reservation and inventory management, built to stay correct under simultaneous orders.',
+        bullets: [
+          'Enforced ACID guarantees on every reservation so two customers can never take the same unit.',
+          'Used row-level locking in PostgreSQL to serialize access to contested stock rows.',
+          'Modeled products, stock movements and reservations as a relational schema with explicit constraints.',
+          'Built the storefront on top of the same API so the reservation flow is exercised end to end.'
+        ]
+      },
       promptrefiner: {
         title: 'Prompt Refiner — AI Requirements Tool',
         desc: 'AI assistant converting raw developer ideas into structured, copy-paste ready software specifications.',
@@ -428,6 +438,16 @@ window.t = {
           'تطبيق عزل بيانات المستأجرين على مستوى الصفوف بقاعدة البيانات لضمان خصوصية مطلقة للشركات.',
           'تطوير أكثر من 17 واجهة برمجية REST API متكاملة موثقة بالكامل باستخدام Swagger.',
           'توليد تقارير وقوائم مالية حية (قائمة الدخل، الميزانية العمومية).'
+        ]
+      },
+      aldaleel: {
+        title: 'الدليل الرقمي — واجهة برمجية لحجز المخزون',
+        desc: 'واجهة Django REST عالية التحمّل لحجز المخزون وإدارته، مبنية عشان تفضل صحيحة حتى مع الطلبات المتزامنة.',
+        bullets: [
+          'ضمان خصائص ACID في كل عملية حجز بحيث مستحيل عميلين يحجزوا نفس الوحدة.',
+          'استخدام قفل على مستوى الصفوف في PostgreSQL لتنظيم الوصول لصفوف المخزون المتنازع عليها.',
+          'نمذجة المنتجات وحركات المخزون والحجوزات في مخطط علائقي بقواعد واضحة.',
+          'بناء واجهة المتجر فوق نفس الـAPI عشان مسار الحجز يتجرب من أوله لآخره.'
         ]
       },
       promptrefiner: {
