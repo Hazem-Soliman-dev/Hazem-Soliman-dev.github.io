@@ -59,14 +59,13 @@ const filesList = [
 ];
 
 const projectFiles = [
+  { id: 'mosanada.json', icon: 'json', type: 'json', path: 'projects/mosanada.json', key: 'mosanada', github: 'https://github.com/Hazem-Soliman-dev/mosanada', live: 'https://mosanada-production.up.railway.app/api/docs' },
   { id: 'medflow.json', icon: 'json', type: 'json', path: 'projects/medflow.json', key: 'medflow', github: '#', live: 'https://med-flow-frontend.vercel.app' },
   { id: 'otasky.json', icon: 'json', type: 'json', path: 'projects/otasky.json', key: 'otasky', github: '#', live: 'https://otasky.com' },
   { id: 'nexflow.json', icon: 'json', type: 'json', path: 'projects/nexflow.json', key: 'nexflow', github: 'https://github.com/Hazem-Soliman-dev/nextflow', live: 'https://next-flow-taupe.vercel.app' },
   { id: 'hireflow.json', icon: 'json', type: 'json', path: 'projects/hireflow.json', key: 'hireflow', github: 'https://github.com/Hazem-Soliman-dev/HireFlow', live: 'https://hire-flow-eosin.vercel.app' },
   { id: 'insight_agent.json', icon: 'json', type: 'json', path: 'projects/insight_agent.json', key: 'insightagent', github: 'https://github.com/Hazem-Soliman-dev/Insight-Agent', live: 'https://insight-agent-frontend-lilac.vercel.app' },
   { id: 'proposligo.json', icon: 'json', type: 'json', path: 'projects/proposligo.json', key: 'proposligo', github: 'https://github.com/Hazem-Soliman-dev/ProposliGo', live: 'https://proposligo.vercel.app' },
-  { id: 'electro_pi.json', icon: 'json', type: 'json', path: 'projects/electro_pi.json', key: 'electropi', github: 'https://github.com/Hazem-Soliman-dev/Electro', live: 'https://electro-pink.vercel.app' },
-  { id: 'mosanada.json', icon: 'json', type: 'json', path: 'projects/mosanada.json', key: 'mosanada', github: 'https://github.com/Hazem-Soliman-dev/mosanada', live: 'https://mosanada-production.up.railway.app/api/docs' },
 ];
 
 // Combine all file keys for lookup
