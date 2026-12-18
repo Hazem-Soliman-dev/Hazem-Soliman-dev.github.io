@@ -149,6 +149,26 @@ window.t = {
           'Generated real-time corporate financial reports (Income Statement, Balance Sheet).'
         ]
       },
+      sufra: {
+        title: 'Sufra — Java Food-Ordering Service (team codebase)',
+        desc: 'A shared Java codebase I contribute to with my teammates through pull requests, applying what I learn in Raya\'s Java track.',
+        bullets: [
+          'Shipped a change that enforces once-per-customer promo-code redemption in PromoEngine and Checkout.',
+          'Wrote the JUnit 5 suite that proves it, covering repeat redemptions and invalid codes.',
+          'Added JUnit tests for delivery-fee calculation and phone validation in the shared Phone class.',
+          'Review my teammates\' pull requests, including the SMS delivery-notification feature.'
+        ]
+      },
+      transactionpipeline: {
+        title: 'Transaction Pipeline — Java 21 Design Patterns',
+        desc: 'A zero-framework Java 21 transaction processing pipeline, built to practise design patterns and concurrency properly.',
+        bullets: [
+          'Wired Chain of Responsibility, Strategy, Observer and Builder without a framework.',
+          'Used virtual threads for concurrency, keeping the pipeline correct under load.',
+          'Covered the pipeline with a JUnit 5 suite built and tested by Maven on every push through GitHub Actions.',
+          'Kept it as the reference I go back to while studying design patterns.'
+        ]
+      },
       aldaleel: {
         title: 'Aldaleel-Raqamee — Stock Reservation & Inventory API',
         desc: 'High-concurrency Django REST API for stock reservation and inventory management, built to stay correct under simultaneous orders.',
@@ -438,6 +458,26 @@ window.t = {
           'تطبيق عزل بيانات المستأجرين على مستوى الصفوف بقاعدة البيانات لضمان خصوصية مطلقة للشركات.',
           'تطوير أكثر من 17 واجهة برمجية REST API متكاملة موثقة بالكامل باستخدام Swagger.',
           'توليد تقارير وقوائم مالية حية (قائمة الدخل، الميزانية العمومية).'
+        ]
+      },
+      sufra: {
+        title: 'سُفرة — خدمة طلبات مكتوبة بـJava (كود فريق)',
+        desc: 'قاعدة كود Java مشتركة بأساهم فيها مع زمايلي من خلال pull requests، وبتطبق اللي بتعلمه في مسار Java.',
+        bullets: [
+          'نفذت تغيير يمنع استخدام كود الخصم أكتر من مرة للعميل في PromoEngine وCheckout.',
+          'كتبت الـJUnit 5 suite اللي تثبت ده، وبتغطي تكرار الاستخدام والأكواد الغلط.',
+          'أضفت اختبارات JUnit لحساب رسوم التوصيل وللتحقق من رقم الموبايل في كلاس Phone.',
+          'براجع pull requests بتاعة زمايلي، ومنها ميزة إشعارات الـSMS.'
+        ]
+      },
+      transactionpipeline: {
+        title: 'Transaction Pipeline — design patterns على Java 21',
+        desc: 'خط معالجة معاملات بـJava 21 من غير أي framework، معمول عشان أتدرب على design patterns والتزامن بشكل سليم.',
+        bullets: [
+          'ركبت Chain of Responsibility وStrategy وObserver وBuilder من غير framework.',
+          'استخدمت virtual threads للتزامن مع الحفاظ على صحة النتائج تحت الضغط.',
+          'غطيت الخط بـJUnit 5 suite وMaven بيبنيها ويشغّل اختباراتها مع كل push عن طريق GitHub Actions.',
+          'بستخدمه كمرجع أرجعله وأنا بذاكر design patterns.'
         ]
       },
       aldaleel: {
