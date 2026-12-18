@@ -151,22 +151,22 @@ window.t = {
       },
       sufra: {
         title: 'Sufra — Java Food-Ordering Service (team codebase)',
-        desc: 'A shared Java codebase I contribute to with my teammates through pull requests, applying what I learn in Raya\'s Java track.',
+        desc: 'A shared Java codebase I contribute to with my teammates through pull requests.',
         bullets: [
-          'Shipped a change that enforces once-per-customer promo-code redemption in PromoEngine and Checkout.',
-          'Wrote the JUnit 5 suite that proves it, covering repeat redemptions and invalid codes.',
-          'Added JUnit tests for delivery-fee calculation and phone validation in the shared Phone class.',
+          'Shipped a merged change that enforces once-per-customer promo-code redemption in PromoEngine and Checkout, so a code cannot be reused across orders.',
+          'Wrote the 118-line JUnit 5 suite that proves it, covering repeat redemptions and invalid codes.',
+          'Added phone validation to the shared Phone class and JUnit tests for delivery-fee calculation.',
           'Review my teammates\' pull requests, including the SMS delivery-notification feature.'
         ]
       },
       transactionpipeline: {
         title: 'Transaction Pipeline — Java 21 Design Patterns',
-        desc: 'A zero-framework Java 21 transaction processing pipeline, built to practise design patterns and concurrency properly.',
+        desc: 'A zero-framework Java 21 pipeline that pushes a transaction through validation, fraud screening, discounting and execution stages.',
         bullets: [
-          'Wired Chain of Responsibility, Strategy, Observer and Builder without a framework.',
-          'Used virtual threads for concurrency, keeping the pipeline correct under load.',
-          'Covered the pipeline with a JUnit 5 suite built and tested by Maven on every push through GitHub Actions.',
-          'Kept it as the reference I go back to while studying design patterns.'
+          'Built the stage chain on Chain of Responsibility, with Strategy for the business rules and Observer for transaction listeners.',
+          'Wrote a fraud stage that checks blocked accounts, an amount ceiling and per-account velocity inside a sliding one-minute window.',
+          'Added retry with exponential backoff, a delay cap and equal jitter so concurrent retries spread out instead of bunching.',
+          'Runs each transaction on a virtual thread and covers the pipeline with 11 JUnit 5 test classes, including the retry and velocity edge cases.'
         ]
       },
       aldaleel: {
@@ -462,22 +462,22 @@ window.t = {
       },
       sufra: {
         title: 'سُفرة — خدمة طلبات مكتوبة بـJava (كود فريق)',
-        desc: 'قاعدة كود Java مشتركة بأساهم فيها مع زمايلي من خلال pull requests، وبتطبق اللي بتعلمه في مسار Java.',
+        desc: 'قاعدة كود Java مشتركة بأساهم فيها مع زمايلي من خلال pull requests.',
         bullets: [
-          'نفذت تغيير يمنع استخدام كود الخصم أكتر من مرة للعميل في PromoEngine وCheckout.',
-          'كتبت الـJUnit 5 suite اللي تثبت ده، وبتغطي تكرار الاستخدام والأكواد الغلط.',
-          'أضفت اختبارات JUnit لحساب رسوم التوصيل وللتحقق من رقم الموبايل في كلاس Phone.',
+          'نفذت تغيير اترجع في الريبو الأساسي بيمنع استخدام كود الخصم أكتر من مرة للعميل في PromoEngine وCheckout.',
+          'كتبت الـJUnit 5 suite اللي تثبت ده، 118 سطر، وبتغطي تكرار الاستخدام والأكواد الغلط.',
+          'أضفت التحقق من رقم الموبايل في كلاس Phone واختبارات JUnit لحساب رسوم التوصيل.',
           'براجع pull requests بتاعة زمايلي، ومنها ميزة إشعارات الـSMS.'
         ]
       },
       transactionpipeline: {
         title: 'Transaction Pipeline — design patterns على Java 21',
-        desc: 'خط معالجة معاملات بـJava 21 من غير أي framework، معمول عشان أتدرب على design patterns والتزامن بشكل سليم.',
+        desc: 'خط معالجة معاملات بـJava 21 من غير أي framework، بيمرر العملية على مراحل تحقق وفحص احتيال وخصم وتنفيذ.',
         bullets: [
-          'ركبت Chain of Responsibility وStrategy وObserver وBuilder من غير framework.',
-          'استخدمت virtual threads للتزامن مع الحفاظ على صحة النتائج تحت الضغط.',
-          'غطيت الخط بـJUnit 5 suite وMaven بيبنيها ويشغّل اختباراتها مع كل push عن طريق GitHub Actions.',
-          'بستخدمه كمرجع أرجعله وأنا بذاكر design patterns.'
+          'بنيت سلسلة المراحل بـChain of Responsibility، والقواعد بـStrategy، والمستمعين بـObserver.',
+          'كتبت مرحلة فحص احتيال بتتحقق من الحسابات المحظورة وسقف المبلغ وعدد العمليات في الدقيقة لكل حساب.',
+          'ضفت إعادة محاولة بـexponential backoff مع سقف للوقت وjitter عشان المحاولات المتزامنة تتوزع.',
+          'كل عملية بتتنفذ على virtual thread، والمشروع متغطي بـ11 كلاس اختبار JUnit 5 بما فيهم حالات الـretry والـvelocity.'
         ]
       },
       aldaleel: {
