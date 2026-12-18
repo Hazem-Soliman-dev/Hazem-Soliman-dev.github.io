@@ -59,6 +59,8 @@ const filesList = [
 ];
 
 const projectFiles = [
+  { id: 'sufra.json', icon: 'json', type: 'json', path: 'projects/sufra.json', key: 'sufra', github: 'https://github.com/Hazem-Soliman-dev/Sufra', live: '' },
+  { id: 'transaction_pipeline.json', icon: 'json', type: 'json', path: 'projects/transaction_pipeline.json', key: 'transactionpipeline', github: 'https://github.com/Hazem-Soliman-dev/transaction-pipeline', live: '' },
   { id: 'mosanada.json', icon: 'json', type: 'json', path: 'projects/mosanada.json', key: 'mosanada', github: 'https://github.com/Hazem-Soliman-dev/mosanada', live: 'https://mosanada-production.up.railway.app/api/docs' },
   { id: 'aldaleel.json', icon: 'json', type: 'json', path: 'projects/aldaleel.json', key: 'aldaleel', github: 'https://github.com/Hazem-Soliman-dev/Aldaleel-Raqamee', live: 'https://aldaleel-raqamee-eight.vercel.app' },
   { id: 'medflow.json', icon: 'json', type: 'json', path: 'projects/medflow.json', key: 'medflow', github: '#', live: 'https://med-flow-frontend.vercel.app' },
@@ -455,6 +457,8 @@ function getTechStack(key) {
     insightagent: ["NestJS", "Prisma", "PostgreSQL", "Redis", "Groq SDK", "Clerk", "Polar", "Next.js 14", "ShadCN", "Radix UI", "Tailwind CSS", "Recharts"],
     proposligo: ["Next.js 16", "React 19", "TypeScript", "Prisma", "PostgreSQL", "Clerk", "Groq SDK", "Polar", "Tailwind CSS"],
     mosanada: ["NestJS", "TypeScript", "Prisma", "PostgreSQL", "JWT", "Swagger", "Vercel"],
+    sufra: ["Java 17", "Maven", "JUnit 5", "Git", "Code Review"],
+    transactionpipeline: ["Java 21", "Virtual Threads", "Design Patterns", "JUnit 5", "Maven", "GitHub Actions"],
     aldaleel: ["Python", "Django REST Framework", "PostgreSQL", "Row-Level Locking", "ACID Transactions"],
     promptrefiner: ["Next.js", "TypeScript", "Tailwind CSS", "Groq AI"],
     kontainar: ["Next.js 16", "TypeScript", "Tailwind CSS", "Zustand", "React 19", "Material-UI", "Laravel 12", "MySQL", "Redis"],
