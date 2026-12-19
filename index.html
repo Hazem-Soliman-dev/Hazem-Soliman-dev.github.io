@@ -3,80 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Global Error Diagnostic Handler -->
-  <script>
-    window.addEventListener('error', function(e) {
-      setTimeout(function() {
-        const errDiv = document.createElement('div');
-        errDiv.style.position = 'fixed';
-        errDiv.style.top = '0';
-        errDiv.style.left = '0';
-        errDiv.style.width = '100%';
-        errDiv.style.backgroundColor = '#ff4444';
-        errDiv.style.color = '#ffffff';
-        errDiv.style.padding = '12px';
-        errDiv.style.zIndex = '999999';
-        errDiv.style.fontFamily = 'monospace';
-        errDiv.style.fontSize = '12px';
-        errDiv.style.whiteSpace = 'pre-wrap';
-        errDiv.innerHTML = '<strong>JS EXCEPTION:</strong> ' + e.message + ' at ' + e.filename + ':' + e.lineno + ':' + e.colno + '<br><br>' + (e.error ? e.error.stack : '');
-        document.body.appendChild(errDiv);
-      }, 100);
-    });
-  </script>
-  
-  <title>Hazem Soliman | Full-Stack Developer | Portfolio Workspace</title>
-  <meta name="description" content="Personal interactive developer portfolio of Hazem Soliman - Full-Stack Developer. Specializing in NestJS, React, Next.js, and AI integrations.">
-  
-  <!-- Font and Styling -->
-  <link rel="stylesheet" href="css/styles.css?v=5">
-  
-  <!-- Lucide Icons Library (Vanilla JS Integration) -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+
+  <title>Hazem Soliman | Full-Stack Engineer | Portfolio Workspace</title>
+  <meta name="description" content="Interactive IDE portfolio of Hazem Soliman — Full-Stack Engineer specializing in Java backends, TypeScript front ends, JUnit 5 testing, and practical AI tooling.">
+
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hazem-soliman-dev.github.io/">
+  <meta property="og:title" content="Hazem Soliman | Full-Stack Engineer">
+  <meta property="og:description" content="Java backends and TypeScript front ends, with JUnit 5 test suites. Interactive IDE portfolio with Agent Orchestrator mode.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Hazem Soliman | Full-Stack Engineer">
+  <meta name="twitter:description" content="Java backends and TypeScript front ends, with JUnit 5 test suites.">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236C63FF'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23FFFFFF'%3EHS%3C/text%3E%3C/svg%3E">
+
+  <!-- Stylesheets (cache-busted for GitHub Pages / CDN updates) -->
+  <link rel="stylesheet" href="css/tokens.css?v=20261219">
+  <link rel="stylesheet" href="css/styles.css?v=20261219">
+
+  <!-- Pinned Lucide Icons Library -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 </head>
 <body>
 
   <!-- Screen Reader Live region announcer -->
   <div role="status" aria-live="polite" aria-atomic="true" class="ag-sr-only" id="ag-announcer"></div>
 
-  <!-- Mobile Drawer Overlay -->
+  <!-- Drawer Overlay (Mobile/Tablet) -->
   <div class="ag-sidebar-overlay" id="ag-sidebar-overlay"></div>
 
   <!-- Full Shell Layout -->
-  <div class="ag-shell">
-    
+  <div class="ag-shell" id="ag-shell">
+
     <!-- ── Top Header Navigation ── -->
     <header class="ag-topbar" id="ag-topbar">
       <div class="ag-topbar-start">
+        <button class="ag-icon-btn ag-sidebar-toggle-btn" id="ag-sidebar-toggle" aria-label="Toggle Explorer">
+          <i data-lucide="menu" style="width: 18px; height: 18px;"></i>
+        </button>
+
         <div class="ag-logo">
           <span class="ag-logo-text">HAZEM.DEV</span>
         </div>
-        
+
         <div class="ag-breadcrumb">
           <span class="ag-breadcrumb-slash">/</span>
           <span class="ag-breadcrumb-active" id="ag-breadcrumb-active">about_me.md</span>
         </div>
       </div>
-      
+
       <!-- Interactive Search Dropdown -->
       <div class="ag-search-wrap">
         <div class="ag-search-input-box">
-          <i data-lucide="search" class="ag-search-icon"></i>
-          <input type="text" id="ag-search-input" class="ag-search-input" placeholder="Search..." autocomplete="off">
+          <i data-lucide="search" class="ag-search-icon" style="width: 14px; height: 14px;"></i>
+          <input type="text" id="ag-search-input" class="ag-search-input" placeholder="Search projects, skills, etc..." autocomplete="off">
+          <kbd class="ag-kbd-hint" aria-hidden="true">Ctrl K</kbd>
         </div>
         <div class="ag-search-results hidden" id="ag-search-results"></div>
       </div>
-      
+
       <div class="ag-topbar-end">
+        <!-- Agent Mode / Orchestrator Toggle -->
+        <button class="ag-agent-toggle" id="ag-agent-toggle" aria-label="Toggle Agent Orchestrator" aria-expanded="false">
+          <span class="ag-pulse-dot" aria-hidden="true"></span>
+          <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
+          <span class="ag-agent-toggle-label" id="ag-agent-toggle-label">Agent Mode</span>
+        </button>
+
         <!-- Theme Switcher Toggle -->
         <button class="ag-icon-btn" id="ag-theme-toggle" aria-label="Toggle theme">
-          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" id="ag-theme-icon" style="width: 16px; height: 16px;"></i>
         </button>
-        
+
         <!-- Language Switcher Toggle -->
         <button class="ag-icon-btn ag-lang-btn" id="ag-lang-toggle" aria-label="Toggle language">
-          <i data-lucide="languages" style="margin-inline-end: var(--ag-sp-1); width:16px; height:16px;"></i>
+          <i data-lucide="languages" style="margin-inline-end: var(--ag-sp-1); width: 15px; height: 15px;"></i>
           <span id="ag-lang-label">العربية</span>
         </button>
       </div>
@@ -86,21 +90,21 @@
     <aside class="ag-sidebar" id="ag-sidebar">
       <div class="ag-sidebar-header">
         <h2 id="ag-explorer-title">Explorer</h2>
-        <i data-lucide="sidebar" style="width: 14px; height: 14px; color: var(--ag-text-3);"></i>
+        <i data-lucide="panel-left" style="width: 14px; height: 14px; color: var(--ag-text-3);"></i>
       </div>
-      
+
       <div class="ag-explorer-tree">
         <div class="ag-tree-node">
           <!-- Root Workspace Folder -->
           <div class="ag-folder-node" data-id="root" style="padding-inline-start: var(--ag-sp-2)">
             <i data-lucide="chevron-right" class="ag-folder-arrow" style="transform: rotate(90deg);"></i>
-            <i data-lucide="folder-open" style="color: var(--ag-accent); width:14px; height:14px;"></i>
+            <i data-lucide="folder-open" style="color: var(--ag-accent); width: 14px; height: 14px;"></i>
             <span class="ag-folder-name" id="ag-workspace-title">hazem-soliman-dev</span>
           </div>
-          
+
           <!-- Sublist containing files and project folder -->
           <div class="ag-folder-sublist" id="ag-root-sublist">
-            
+
             <!-- about_me.md -->
             <div class="ag-file-node" data-id="about_me.md">
               <span class="ag-node-icon"><i data-lucide="file-text" style="color:#3b82f6; width:14px; height:14px;"></i></span>
@@ -113,50 +117,19 @@
               <span class="ag-file-name">skills.json</span>
             </div>
 
-            <!-- projects/ folder -->
+            <!-- projects/ folder (expanded by default, populated dynamically from js/data.js) -->
             <div class="ag-tree-node">
               <div class="ag-folder-node ag-folder-toggle" data-id="projects">
-                <i data-lucide="chevron-right" class="ag-folder-arrow"></i>
-                <i data-lucide="folder" style="color: var(--ag-accent); width:14px; height:14px;"></i>
+                <i data-lucide="chevron-right" class="ag-folder-arrow expanded"></i>
+                <i data-lucide="folder-open" style="color: var(--ag-accent); width:14px; height:14px;"></i>
                 <span class="ag-folder-name">projects</span>
               </div>
-              
-              <div class="ag-folder-sublist collapsed" id="ag-projects-sublist">
-                <div class="ag-file-node" data-id="medflow.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">medflow.json</span>
-                </div>
-                <div class="ag-file-node" data-id="otasky.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">otasky.json</span>
-                </div>
-                <div class="ag-file-node" data-id="nexflow.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">nexflow.json</span>
-                </div>
-                <div class="ag-file-node" data-id="hireflow.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">hireflow.json</span>
-                </div>
-                <div class="ag-file-node" data-id="insight_agent.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">insight_agent.json</span>
-                </div>
-                <div class="ag-file-node" data-id="proposligo.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">proposligo.json</span>
-                </div>
-                <div class="ag-file-node" data-id="electro_pi.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">electro_pi.json</span>
-                </div>
-                <div class="ag-file-node" data-id="mosanada.json">
-                  <span class="ag-node-icon"><i data-lucide="braces" style="color:#f59e0b; width:12px; height:12px;"></i></span>
-                  <span class="ag-file-name">mosanada.json</span>
-                </div>
+
+              <div class="ag-folder-sublist" id="ag-projects-sublist">
+                <!-- Populated dynamically by js/app.js from window.PORTFOLIO_DATA.projects -->
               </div>
             </div>
-            
+
             <!-- experience.csv -->
             <div class="ag-file-node" data-id="experience.csv">
               <span class="ag-node-icon"><i data-lucide="table" style="color:#10b981; width:14px; height:14px;"></i></span>
@@ -182,24 +155,54 @@
 
     <!-- ── Main Editor Tabs and Canvas ── -->
     <main class="ag-editor-pane">
-      
+
       <!-- Open tabs and view controls -->
       <div class="ag-tabs-bar">
         <div class="ag-tabs-list" id="ag-tabs-list">
           <!-- Active tabs rendered dynamically -->
         </div>
-        
+
         <div class="ag-editor-controls">
           <button class="ag-editor-ctrl-btn" id="ag-btn-code-mode">Code</button>
           <button class="ag-editor-ctrl-btn active" id="ag-btn-preview-mode">Preview</button>
         </div>
       </div>
-      
+
       <!-- Editor Canvas -->
       <div class="ag-editor-body" id="ag-editor-content">
-        <!-- Renders raw code syntax or visual preview based on states -->
+        <!-- Renders raw code syntax or visual preview based on state -->
       </div>
     </main>
+
+    <!-- ── Right-hand Agent Mode / Orchestrator Pane ── -->
+    <aside class="ag-agent-pane" id="ag-agent-pane" aria-label="Agent Orchestrator" aria-hidden="true">
+      <div class="ag-agent-header">
+        <div class="ag-agent-header-title">
+          <span class="ag-pulse-dot" aria-hidden="true"></span>
+          <i data-lucide="cpu" style="width: 14px; height: 14px; color: var(--ag-accent);"></i>
+          <span id="ag-agent-title">Orchestrator</span>
+          <span class="ag-agent-badge" id="ag-agent-badge">LOCAL AI GUIDE</span>
+        </div>
+        <button class="ag-icon-btn" id="ag-agent-close" aria-label="Close Orchestrator">
+          <i data-lucide="x" style="width: 15px; height: 15px;"></i>
+        </button>
+      </div>
+
+      <div class="ag-agent-prompts" id="ag-agent-prompts">
+        <!-- Quick recruiter prompt chips rendered dynamically -->
+      </div>
+
+      <div class="ag-agent-feed" id="ag-agent-feed" role="log" aria-live="polite">
+        <!-- Agent orchestrator conversation & trace cards -->
+      </div>
+
+      <form class="ag-agent-form" id="ag-agent-form">
+        <input type="text" id="ag-agent-input" class="ag-agent-input" placeholder="Ask about projects, stack, experience..." autocomplete="off">
+        <button type="submit" class="ag-agent-send-btn" id="ag-agent-send" aria-label="Send query">
+          <i data-lucide="arrow-up" style="width: 15px; height: 15px;"></i>
+        </button>
+      </form>
+    </aside>
 
     <!-- ── Simulated Terminal BASH Console ── -->
     <section class="ag-terminal-pane" id="ag-terminal-pane">
@@ -208,21 +211,21 @@
           <i data-lucide="terminal" style="width: 14px; height: 14px; color: #a0a3bd;"></i>
           <span id="ag-terminal-title">Terminal — bash</span>
         </div>
-        
+
         <div class="ag-terminal-controls">
           <button class="ag-terminal-btn" id="ag-terminal-collapse-btn" aria-label="Minimize terminal">
             <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i>
           </button>
         </div>
       </div>
-      
+
       <div class="ag-terminal-body-wrap" id="ag-terminal-body-wrap">
         <div class="ag-terminal-body" id="ag-terminal-body">
           <div class="ag-terminal-output" id="ag-terminal-output">
             <!-- Simulated commands output goes here -->
           </div>
         </div>
-        
+
         <div class="ag-terminal-input-row">
           <span class="ag-terminal-input-prompt" id="ag-terminal-input-prompt">hazem-dev@portfolio:~$</span>
           <input type="text" id="ag-terminal-input" class="ag-terminal-input" autocomplete="off" aria-label="Terminal input line">
@@ -235,27 +238,31 @@
       <div class="ag-statusbar-start">
         <div class="ag-status-item branch" id="ag-status-branch">
           <i data-lucide="git-branch" style="width: 12px; height: 12px;"></i>
-          git branch: main
+          <span id="ag-status-branch-text">git branch: main</span>
         </div>
         <div class="ag-status-item" id="ag-status-ready">
           Ready
         </div>
       </div>
-      
+
       <div class="ag-statusbar-center">
         <div class="ag-status-item" id="ag-status-message">
-          Hazem is open to remote opportunities
+          Open to remote opportunities
         </div>
       </div>
-      
+
       <div class="ag-statusbar-end">
+        <button class="ag-status-agent-btn" id="ag-status-agent" type="button">
+          <span class="ag-pulse-dot" aria-hidden="true"></span>
+          <span id="ag-status-agent-text">Agent: Ready</span>
+        </button>
         <div class="ag-status-item" style="font-family: var(--ag-font-mono);">
           LF | UTF-8 | <span id="ag-status-file">about_me.md</span>
         </div>
       </div>
     </footer>
-    
-    <!-- ── Mobile Footer Navigation (Mandatory on <640px) ── -->
+
+    <!-- ── Mobile Footer Navigation (<640px) ── -->
     <nav class="ag-footer-nav" role="navigation" aria-label="Main Navigation">
       <button class="ag-footer-btn" data-key="files" aria-label="Toggle Files Explorer">
         <i data-lucide="folder-open" style="width: 20px; height: 20px;"></i>
@@ -265,57 +272,30 @@
         <i data-lucide="code-2" style="width: 20px; height: 20px;"></i>
         <span class="ag-footer-label">Editor</span>
       </button>
-      <button class="ag-footer-btn" data-key="run" aria-label="Open Terminal Shell">
-        <i data-lucide="play" style="width: 20px; height: 20px;"></i>
-        <span class="ag-footer-label">Run</span>
+      <button class="ag-footer-btn" data-key="agent" aria-label="Open Agent Orchestrator">
+        <i data-lucide="sparkles" style="width: 20px; height: 20px;"></i>
+        <span class="ag-footer-label">Agent</span>
       </button>
-      <button class="ag-footer-btn" data-key="search" aria-label="Search Workspace">
-        <i data-lucide="search" style="width: 20px; height: 20px;"></i>
-        <span class="ag-footer-label">Search</span>
+      <button class="ag-footer-btn" data-key="run" aria-label="Open Terminal Shell">
+        <i data-lucide="terminal" style="width: 20px; height: 20px;"></i>
+        <span class="ag-footer-label">Terminal</span>
       </button>
       <button class="ag-footer-btn" data-key="settings" aria-label="View Contact File">
-        <i data-lucide="settings" style="width: 20px; height: 20px;"></i>
+        <i data-lucide="mail" style="width: 20px; height: 20px;"></i>
         <span class="ag-footer-label">Contact</span>
       </button>
     </nav>
 
   </div>
 
-  <!-- Core Javascript Bootstrapper -->
-  <script src="js/translations.js?v=5"></script>
-  <script src="js/theme.js?v=5"></script>
-  <script src="js/lang.js?v=5"></script>
-  <script src="js/app.js?v=5"></script>
-  <script>
-    // Initialize Lucide icons on document load
-    document.addEventListener('DOMContentLoaded', () => {
-      if (typeof lucide !== 'undefined') {
-        lucide.createIcons();
-      }
-      
-      // Re-trigger icon creation on theme/lang changes or tab switches
-      window.addEventListener('langChanged', () => {
-        if (typeof lucide !== 'undefined') {
-          setTimeout(() => lucide.createIcons(), 50);
-        }
-      });
-      window.addEventListener('themeChanged', () => {
-        if (typeof lucide !== 'undefined') {
-          setTimeout(() => lucide.createIcons(), 50);
-        }
-      });
-      
-      // Intercept DOM node inserts to dynamically inject Lucide icons on rendering
-      const observer = new MutationObserver(() => {
-        if (typeof lucide !== 'undefined') {
-          lucide.createIcons();
-        }
-      });
-      const editorContent = document.getElementById('ag-editor-content');
-      if (editorContent) {
-        observer.observe(editorContent, { childList: true, subtree: true });
-      }
-    });
-  </script>
+  <!-- Toast Notification Container -->
+  <div class="ag-toast-container" id="ag-toast-container" aria-live="polite"></div>
+
+  <!-- Core JavaScript Bootstrapper (deferred & cache-busted) -->
+  <script src="js/data.js?v=20261219" defer></script>
+  <script src="js/translations.js?v=20261219" defer></script>
+  <script src="js/theme.js?v=20261219" defer></script>
+  <script src="js/lang.js?v=20261219" defer></script>
+  <script src="js/app.js?v=20261219" defer></script>
 </body>
 </html>
